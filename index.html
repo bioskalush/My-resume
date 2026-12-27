@@ -1,140 +1,115 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Resume Andrii Dutchak</title>
+<html lang="en"><head><meta charset="utf-8">
+<title>Andrii Dutchak</title>
+<meta name="claude:search" content="Personal resume and portfolio site of Andrii Dutchak, system administrator and web developer moving into DevOps. Shows IT infrastructure, websites, print work, experience and contacts. Bold process cyan, yellow and magenta blocks inspired by print, with a large portrait. Online CV, personal website.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&family=Unbounded:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101317);--ink:light-dark(#14171c,#f3f5f7);--soft:light-dark(#525a66,#b3bbc6);--line:light-dark(#d5d9df,#343a43);--mag:light-dark(#d1005f,#ff6aa9);--k:#14171c;--c:#19b0e8;--y:#ffe02e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Onest,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,Onest,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,60px);font-weight:700}h2{font-size:clamp(28px,3.8vw,44px);font-weight:700}h3{font-size:18px;font-weight:500;line-height:1.3}
+p{margin:0;max-width:62ch}img{display:block;max-width:100%}a{color:inherit}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}.in{max-width:1240px;margin:auto}
+.lead{margin-top:14px;font-size:18px}
+:focus-visible{outline:3px solid var(--mag);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.hero{background:var(--c);color:var(--k);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);min-height:min(760px,94vh)}
+.hero .t{padding:22px 5vw 48px max(5vw,18px);display:flex;flex-direction:column;gap:36px;justify-content:space-between}
+nav{display:flex;flex-wrap:wrap;gap:0 22px}nav a{padding:10px 0;text-decoration:none;font-weight:500}nav a:hover{text-decoration:underline}
+.hero p{text-wrap:pretty;font-size:clamp(18px,1.7vw,21px);margin-top:20px;max-width:34em}
+.role{font-weight:700}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;background:var(--k);color:#fff;text-decoration:none;font:500 16px Onest,sans-serif;border:2px solid var(--k);cursor:pointer}
+.btn.alt{background:none;color:var(--k)}.btn:hover{background:#fff;color:var(--k)}
+.hero figure{margin:0;position:relative;overflow:hidden}.hero figure img{position:absolute;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.swatch{position:absolute;left:0;bottom:0;display:flex}.swatch i{width:clamp(26px,3.4vw,46px);aspect-ratio:1}
+@media(max-width:680px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.hero figure{height:88vw;max-height:440px;order:-1}.hero .t{padding:12px 18px 40px;gap:20px}nav{gap:0 12px;font-size:15px}}
+</style>
+<header class="hero"><div class="t">
+<nav aria-label="Main"><a href="#systems">Systems</a><a href="#work">Websites</a><a href="#print">Print</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<div><h1>Andrii Dutchak</h1><p class="role">System administrator and web developer, moving into DevOps</p>
+<p>I set up and look after servers, networks and backups, and I build the websites that run on them. My goal is a DevOps role that brings the two together.</p>
+<div class="cta"><a class="btn" href="#work">See my work</a><a class="btn alt" href="#contact">Contact me</a></div></div>
+</div><figure><img src="img/andrii.jpg" alt="Portrait of Andrii Dutchak"><span class="swatch" aria-hidden="true"><i style="background:#19b0e8"></i><i style="background:#e4006d"></i><i style="background:#ffe02e"></i><i style="background:#14171c"></i></span></figure></header>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+<main><style>
+#systems{background:var(--k);color:#fff}.sys{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.sys svg{width:100%;max-height:600px}dl{margin:30px 0 0}dl div{padding:15px 0;border-top:1px solid #434a55}dt{font-weight:700;color:var(--c)}dd{margin:2px 0 0}
+@media(max-width:680px){.sys{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="systems"><div class="in sys"><svg id="rack" viewBox="0 0 420 520" role="img" aria-label="Illustration of a server rack with neatly routed cables"></svg><div><h2>Servers, networks and security</h2>
+<dl><div><dt>Servers</dt><dd>Linux and Docker installation, remote access, backups, monitoring and basic cloud configuration</dd></div><div><dt>AI-assisted administration</dt><dd>I use AI assistants to set up, configure and troubleshoot servers, with a working understanding of how the parts fit together</dd></div><div><dt>Networks</dt><dd>MikroTik and Ubiquiti UniFi</dd></div><div><dt>Racks and cable management</dt><dd>Orderly cabling that is easy to trace and service</dd></div><div><dt>CCTV, access control and alarms</dt><dd>Hikvision, U-Prox and Ajax</dd></div><div><dt>Workstations</dt><dd>Windows, macOS and Linux: installation, diagnostics, repair, upgrades and basic data recovery</dd></div></dl></div></div></section>
 
-    <link rel="stylesheet" href="styles/styles.css">
-</head>
-<body>
+<style>
+.sites{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:36px 24px;margin-top:40px}
+.sites button{grid-column:span 2;background:none;border:0;padding:0;color:inherit;font:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column}
+.sites img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top;border:1px solid var(--line)}
+.sites button:hover img{border-color:var(--mag)}.sites h3{margin-top:14px}.sites span{color:var(--soft);font-size:16px;margin-top:3px}
+.how{margin-top:52px;border-top:3px solid var(--ink);padding-top:22px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}.how p{color:var(--soft);margin-top:6px}
+@media(max-width:680px){.sites{gap:28px 14px}.sites button{grid-column:span 3}.sites button:first-child{grid-column:span 6}.sites h3{font-size:16px}.sites span{font-size:15px}.how{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="work"><div class="in"><h2>Websites and online stores</h2>
+<p class="lead">Company sites, landing pages and shops. Select one to see the screenshot in full.</p>
+<div class="sites" id="sites"></div>
+<div class="how"><div><h3>Platforms</h3><p>WordPress, OpenCart, Joomla and DataLife Engine</p></div><div><h3>Code</h3><p>HTML, CSS, JavaScript, PHP, React, Node.js, Webpack and Git</p></div><div><h3>Design</h3><p>Page structure and interface design in Figma and Photoshop, adapted for mobile</p></div><div><h3>Launch and care</h3><p>Speed optimization, basic SEO, testing and ongoing maintenance</p></div></div>
+</div></section>
 
-    <!--main-->
-<div class="main">
-   <div>
-        <!--main content-->    
-        <div class="content_main">
-            <!--about-->
-            <div><h2 class="about">Front-End Developer</h2>
-                <h1 class="title_name">Andrii Dutchak</h1>
-                <p class="main_text_about">- I own a computer (MS Office (Excel, Word), Internet);
-                   <br> - the ability to use a CT and office equipment, network equipment;
-                   <br>- Ability to find the cause of a malfunction and correct it;
-                   <br>- Knowledge of major operating systems (Windows, MacOS, Linux and mobile. IOS, Android);
-                   <br>- I have an average level of programming on php, css, html;
-                   <br>- I create WEB sites based on the main known CMS (DLE, WordPress, OpenCart, etc.);
-                   <br>- experience with Corel programs Draw, Photoshop, Indesig , PageMaker;
-                   <br>- experience with clients;
-                   <br>- competent written and spoken language;
-                   <br>- skills of personnel management;
-                   <br>- Ability to negotiate freely;
-                   - Knowledge of languages: Ukrainian - native; Russian - fluent in my possession; English - Intermediate level.
-                    </p></div>
-        </div>
-        <!--projects-->
-        <div class="content_main">
-            <h3>Projects</h3>
-            <ol class="main_text">
-                <li class="project_li"><a class="href_class" href="https://budmetal.com"><span class="href_class">budmetal.com</span> </a> <span class="href_class"> .................................... </span>
-                   <span class="main_text_1">[</span>  Opencart Pro 2.3 <span class="main_text_1">]</span></li> 
-                
-                <li class="project_li"><a class="href_class" href="https://xn--80aaabhi4ekhcj.com"><span class="href_class">добрасправа.com</span> </a> <span class="href_class">...........................</span>
-                    <span class="main_text_1">[</span> WordPress <span class="main_text_1">]</span></li>
-                
-                <li class="project_li"><a class="href_class" href="https://eymanauto.com"><span class="href_class">eymanauto.com</span> </a> <span class="href_class">.................................</span>
-                    <span class="main_text_1">[</span> OC Store <span class="main_text_1">]</span></li>
-                
-            </ol>
-        </div>
-        <!--work-->
-        <div class="content_main">
-            <h3>Work <span class="text_orange">Experience <span class="text_orange">level</span> </span></h3>
-            <!--Company 1-->
-            <div>
-                <h4>Manager</h4>
-                <h5 class="main_text_education">2015-2019 | Ukraine | <span >Kalush</span> </h5>
-                <ul class="main_text">
-                    <li>consulting clients</li>
-                    <li>document management</li>
-                    <li>advertising campaigns</li>
-                    <li>maintenance of an Internet site </li>
-                    <li>work with paper catalogs</li>
-                </ul>
-            </div>
-             <!--Company 2-->
-             <div>
-                <h4>Graphic <span class="text_orange">designer</span> </h4>
-                <h5 class="main_text_education">2008-2013 | Ukraine | <span >Broshniv</span></h5>
-                <ul class="main_text">
-                    <li>layout of advertising brochures, business cards, banners and other promotional products</li>
-                    <li>processing of photos</li>
-                    <li>layout of magazines, newspapers, books</li>
-                    <li>to print preparation, flexography , color separation</li>
-                </ul>
-             </div>
-              <!--Company 3-->
-            <div><h4>Operator of the <span class="text_orange">photolaborator</span> </h4>
-                <h5 class="main_text_education">2007-2008  | Ukraine | Kalush</h5>
-                <ul class="main_text">
-                    <li>the manifestation of the film</li>
-                    <li>Printing photos on an analog photo car</li>
-                    <li>photo on documents</li>               
-                 </ul></div>
-        </div>
-        <!--Education-->
-        <div class="content_main">
-            <H3>Education</H3>
-            <h5 class="text_orange" >Kalush Chemical Technology College</h5>
-            <h5>Maintenance and repair of equipment of the enterprises of the chemical and oil refining industry</h5>
-            <h5 class="main_text_education">2003-2007 | Ukraine | Kalush</h5>
-        </div>
-        <!--sitebar-->
-   </div>   
-        <aside>  
-            <img src="img/photo1.jpg" alt="my photo" class="ava">
-            <!--Contacts-->
-            <div class="contacts">
-                <h3 class="sitebar_title_contacts">Contacts</h3>
-                <div>
-                    <p> <span class="contact_type">C:</span>  <a href="tel:+380990582099" class="contact_link">+38 099 0582 099</a></p> 
-                    <p> <span class="contact_type">E:</span>  <a href="mailto:bioskalush@gmail.com" class="contact_link">bioskalush@gmail.com</a> </p> 
-                </div>
-            </div> 
-            <!--Tech skils-->
-            <div>
-                <h3 class="sitebar_title_tech">Tech Skills</h3>
-                <ul class="sitebar_li">
-                    <li> <span class="sitebar_text">HTML5</span> </li>
-                    <li><span class="sitebar_text">CSS3</span></li>
-                    <li><span class="sitebar_text">GIT</span></li>
-                    <li><span class="sitebar_text">WebPack</span></li>
-                    <li><span class="sitebar_text">JavaScript</span></li>
-                    <li><span class="sitebar_text">React.js</span></li>
-                    <li><span class="sitebar_text">Node.js</span></li>
-                </ul>
-            </div>    
-                        <!--Soft skils-->
-                        <div>
-                            <h3 class="sitebar_title_soft">Soft Skills</h3>
-                            <ul class="sitebar_li">
-                                <li><span class="sitebar_text">Scrum</span></li>
-                                <li><span class="sitebar_text">Agile</span></li>
-                                <li><span class="sitebar_text">GTD</span></li>
-                                <li><span class="sitebar_text">Teamwork</span></li>
-                            </ul>
-                        </div> 
-        </aside>
+<style>
+#print{background:var(--y);color:var(--k)}.pr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:36px}
+.pr figure{margin:0;background:#fff;padding:18px;display:flex;flex-direction:column}.pr img{width:100%;height:250px;object-fit:contain}.pr figcaption{margin-top:14px;font-weight:500;font-size:16px}
+#print .note{margin-top:32px}
+@media(max-width:900px){.pr{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.pr img{height:190px}.pr figure{padding:12px}}
+</style>
+<section class="band" id="print"><div class="in"><h2>Design that survives the press</h2><p class="lead">Design, layout, prepress, CMYK preparation and color correction for books, catalogs, newspapers, packaging and advertising.</p>
+<div class="pr"><figure><img src="img/sintra.png" alt="Four Sintra catalogs" loading="lazy"><figcaption>Sintra catalogs</figcaption></figure><figure><img src="img/ice.png" alt="Lasunchyk ice cream catalog cover" loading="lazy"><figcaption>Lasunchyk ice cream catalog</figcaption></figure><figure><img src="img/fire.png" alt="Prykarpattia fire and rescue bulletin cover" loading="lazy"><figcaption>Prykarpattia fire and rescue bulletin</figcaption></figure><figure><img src="img/book.png" alt="Cover of a book by Bohdan Tymkiv" loading="lazy"><figcaption>Book by Bohdan Tymkiv, 2012</figcaption></figure></div>
+<p class="note"><b>Also produced:</b> printed materials for the music artists DZIDZIO and Marta Shpak</p><p><b>Tools:</b> Photoshop, InDesign, CorelDRAW, Acrobat</p></div></section>
 
-</div>
+<style>
+.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:6px 32px;padding:26px 0;border-top:1px solid var(--line)}.job:first-child{border-top:3px solid var(--ink)}
+.job b{font:500 20px/1.3 Unbounded,sans-serif;color:var(--mag)}.job p{margin-top:6px;color:var(--soft)}.jobs{margin-top:36px}
+.ed{margin-top:clamp(44px,6vw,72px)}.ai{margin-top:28px;border-top:3px solid var(--ink);padding-top:26px}.ai p{margin-top:8px;color:var(--soft)}
+@media(max-width:680px){.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="experience"><div class="in"><h2>Experience</h2><div class="jobs">
+<div class="job"><b>2021 to present</b><div><h3>Freelance system administrator and web developer</h3><p>Self-employed. Looked after 10 to 20 servers in a typical month and supported about 50 users. Set up networks, backups and security, and built and maintained websites.</p></div></div>
+<div class="job"><b>2015 to 2019</b><div><h3>Manager</h3><p>Kalush, Ukraine. Advised clients, ran advertising campaigns, handled documents and maintained the company website.</p></div></div>
+<div class="job"><b>2008 to 2013</b><div><h3>Graphic designer</h3><p>Broshniv, Ukraine. Laid out books, magazines, newspapers and advertising. Retouched photos and prepared files for print, including color separation and flexography.</p></div></div>
+<div class="job"><b>2007 to 2008</b><div><h3>Photo lab operator</h3><p>Kalush, Ukraine. Developed film and printed photos.</p></div></div></div>
+<h2 class="ed">Education and languages</h2><div class="jobs">
+<div class="job"><b>2003 to 2007</b><div><h3>Kalush College of Chemical Technology</h3><p>Maintenance and repair of equipment for the chemical and oil refining industry.</p></div></div>
+<div class="job"><b>Languages</b><div><h3>Ukrainian, English, Russian</h3><p>Ukrainian: native. English: intermediate. Russian: fluent.</p></div></div></div>
+<div class="ai"><h3>Also: AI content production</h3><p>Short videos for YouTube, images and sound design with Veo, Kling, Seedance, Nano Banana and Suno.</p></div></div></section></main>
 
-
-</body>
-</html>
+<style>
+#contact{background:var(--c);color:var(--k)}.big{display:inline-block;margin-top:24px;font:500 clamp(18px,3.4vw,36px)/1.2 Unbounded,sans-serif;overflow-wrap:anywhere}
+.ways{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:26px}.ways a{padding:10px 0;font-weight:500}
+</style>
+<footer class="band" id="contact"><div class="in"><h2>Let's talk</h2><p class="lead">I am looking for a job and available now. Open to remote and freelance work worldwide.</p>
+<a class="big" href="mailto:pro.andri.it@gmail.com">pro.andri.it@gmail.com</a>
+<div class="cta"><button class="btn" id="copy">Copy email</button></div>
+<div class="ways"><a href="tel:+380990582098">+38 099 058 20 98</a><a href="https://t.me/in_tern">Telegram</a><a href="https://wa.me/380990582098">WhatsApp</a><a href="https://www.linkedin.com/in/andrii-dutchak">LinkedIn</a></div></div></footer>
+<style>
+dialog{border:0;padding:0;background:var(--bg);color:var(--ink);width:min(1100px,94vw);max-height:92vh}dialog::backdrop{background:#000c}
+dialog div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 16px}dialog .btn{min-height:44px;padding:0 18px}dialog img{width:100%}
+</style>
+<dialog id="dlg" aria-labelledby="dt"><div><h3 id="dt"></h3><button class="btn" id="close">Close</button></div><img id="di" alt=""></dialog>
+<script>{
+const S=[['nadiia','Nadiia','Online lingerie store'],['wood','Wood Facade','Landing page for wooden slat facades and panels'],['dental','Dental Kalina','Dental clinic website in Slovak'],['metal','BudMetal','OpenCart store for loft furniture and metal goods'],['kids','Dytiachyi Svit','Online store for children’s goods'],['paint','Farba-Lak','Online store for paints and coatings'],['ormet','Ormetprom','Website of a metalworking company'],['yard','Kazkovyi Dvir','Playground equipment catalog'],['talya','Talya','Website of a printing house']];
+const $=i=>document.getElementById(i);
+const col=['#19b0e8','#e4006d','#ffe02e','#f3f5f7'];let g='<rect x="60" y="10" width="300" height="500" rx="6" fill="#343b46"/><rect x="84" y="28" width="252" height="464" fill="#0c0f13"/>';
+const box=(y,h,f)=>`<rect x="88" y="${y}" width="244" height="${h}" rx="3" fill="${f}"/>`;
+[40,142].forEach((y,q)=>{g+=box(y,30,'#5a6370')+box(y+60,30,'#262d37');for(let i=0;i<12;i++){const x=102+i*19,c=col[(i/3|0)];g+=`<path d="M${x+5} ${y+17}V${y+73}" stroke="${c}" stroke-width="5" stroke-linecap="round"/><rect x="${x}" y="${y+9}" width="10" height="9" fill="#11151a"/><rect x="${x}" y="${y+70}" width="10" height="9" fill="#11151a"/>`}});
+[246,300,354,408].forEach(y=>{g+=box(y,46,'#464f5c');for(let i=0;i<6;i++)g+=`<rect x="${100+i*28}" y="${y+9}" width="23" height="28" rx="2" fill="#20262f"/>`;g+=`<circle cx="288" cy="${y+16}" r="4" fill="#19b0e8"/><circle cx="288" cy="${y+31}" r="4" fill="#ffe02e"/><rect x="302" y="${y+9}" width="18" height="28" rx="2" fill="#6d7785"/>`});
+col.forEach((c,i)=>g+=`<path d="M${340+i*5} 60V478" stroke="${c}" stroke-width="4"/>`);[110,210,310,410].forEach(y=>g+=`<rect x="334" y="${y}" width="26" height="8" rx="2" fill="#14171c"/>`);
+$('rack').innerHTML=g;
+$('sites').innerHTML=S.map(([f,n,d],i)=>`<button data-i="${i}"><img src="img/${f}.jpg" alt="Screenshot of ${n}"><h3>${n}</h3><span>${d}</span></button>`).join('');
+$('sites').onclick=e=>{const b=e.target.closest('button');if(!b)return;const s=S[b.dataset.i];$('dt').textContent=s[1];$('di').src=`img/${s[0]}.jpg`;$('di').alt='Screenshot of '+s[1];$('dlg').showModal()};
+$('close').onclick=()=>$('dlg').close();$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText('pro.andri.it@gmail.com');$('copy').textContent='Copied'}catch{$('copy').textContent='Select the address above'}};
+}</script></body></html>
